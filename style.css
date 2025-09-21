@@ -1,0 +1,33 @@
+body {
+  background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.calculator {
+  background: #fff;
+  width: 360px;
+}
+
+#display {
+  height: 60px;
+  font-size: 1.5rem;
+  border-radius: 12px;
+}
+
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.button-grid button {
+  height: 60px;
+  font-size: 1.2rem;
+  border-radius: 12px;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+  transition: transform 0.1s ease-in-out;
+}
+
+.button-grid button:active {
+  transform: scale(0.95);
+}
